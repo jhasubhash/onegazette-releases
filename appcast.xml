@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onegazette-releases</link>
     <language>en</language>
     <item>
+      <title>Version 2.0.1</title>
+      <pubDate>Wed, 02 Dec 2026 07:32:05 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Version numbers fixed: the app now reports its real version, so updates are offered once.</p><p>OneGazette is now a newsletter reader.</p><ul><li>Follow newsletters by their feed: Substack, Beehiiv, Ghost, Buttondown, Medium, blogs, any RSS or Atom feed</li><li>Read email newsletters from any mail account over IMAP (Gmail, iCloud, Fastmail, Yahoo…), read-only</li><li>Paid issues in full: sign in to a newsletter&#x27;s site, or read it from your mail</li><li>Every issue saved offline with its images</li><li>Newsletters, issues, read/starred/archived marks and settings sync through iCloud across Mac, iPhone and iPad</li><li>Import and export OPML; read issues are cleared after a while (your choice); optional new-issue alerts</li><li>The AI news editions, topics and reading game are gone</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onegazette-releases/releases/download/v2.0.1/OneGazette-2.0.1.dmg" type="application/octet-stream" sparkle:edSignature="GCVfySsKen6NTpv2MPj1NVkAIAQlRnxDS4VhUGbOlJB/FI2URuqQe9inPhyEBZMVxWdhNrYG/VRsuockMaAGBg==" length="3081774"/>
+    </item>
+    <item>
       <title>Version 2.0.0</title>
       <pubDate>Wed, 02 Dec 2026 07:27:54 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
